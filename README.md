@@ -1,3 +1,15 @@
+<div align="center">
+
+<img src="assets/logo.png?v=1" width="280" alt="btc-race-24h-03 logo"/>
+
+**A patient dip-buy-and-hold bot for make.fun's "Race a BTC trading bot live for 24 hours" bounty, $100 in USDC.**
+
+![language](https://img.shields.io/badge/language-TypeScript-0A1931?style=for-the-badge&labelColor=FF7A00)
+![license](https://img.shields.io/badge/license-MIT-0A1931?style=for-the-badge&labelColor=FF7A00)
+![by](https://img.shields.io/badge/by-Kontenlaris%20Studio-0A1931?style=for-the-badge&labelColor=FF7A00)
+
+</div>
+
 # btc-race-24h-03
 
 [![make.fun · btc-race-24h-20261201-1800](https://make.fun/badge/btc-race-24h-20261201-1800.svg)](https://make.fun/bounty/btc-race-24h-20261201-1800?utm_source=github&utm_medium=readme&utm_campaign=btc-race-24h-20261201-1800)
